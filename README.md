@@ -14,7 +14,7 @@ I write calculation software for cycling and statistics, and tools that turn res
 
 I run **BikeLab Studio** (cycling engineering, Trujillo) and **Zoovet Travel** (international pet export, since 2013, co-directed with Dr. Jessica Camacho García).
 
-The thread that ties the work together is my own framework, the **Dynamic Coherence Model (MCD)**: identity architecture, consistency in decision-making and semantic brand structure.
+The thread that ties the work together is a question: how people and predictive systems build models of each other, and how much of that can be checked.
 
 ---
 
@@ -47,10 +47,21 @@ The DOI badges point to the concept DOI, which always resolves to the latest ver
 
 ## Writing
 
+**Papers** (Zenodo, concept DOI → latest version)
+
+- [Metacognition 2.0: Training the eye for systems that predict](https://carlosravello.com/metacognition-2-0.html) · [`10.5281/zenodo.20092008`](https://doi.org/10.5281/zenodo.20092008)
+- [The profile you didn't write](https://carlosravello.com/the-profile-you-didnt-write.html) · [`10.5281/zenodo.20112409`](https://doi.org/10.5281/zenodo.20112409)
+- [Frontier Thinking](https://carlosravello.com/boundary-thinking.html) · [`10.5281/zenodo.20490765`](https://doi.org/10.5281/zenodo.20490765)
+- [The Third Knowledge Regime](https://carlosravello.com/the-third-knowledge-regime.html) · [`10.5281/zenodo.20298743`](https://doi.org/10.5281/zenodo.20298743)
+- [Nobody appointed it, and it still decides](https://carlosravello.com/epistemological-swiss-army-knife.html) · [`10.5281/zenodo.24116982`](https://doi.org/10.5281/zenodo.24116982)
+
+**Essays**
+
+- [Metacognition 2.0](https://carlosravello.com/metacognition-2-0-essay.html) · what we think the algorithm knows about us, and how much we know about it
 - [Authority before content](https://carlosravello.com/authority-before-content.html) · generative search and Knowledge Graph architecture
 - [What the observer makes real](https://carlosravello.com/what-the-observer-makes-real.html) · Wheeler's it-from-bit, LLM hierarchy, semantic identity
 - [The model that stops updating disappears](https://carlosravello.com/the-model-that-stops-updating-disappears.html) · Sterling & Eyer's allostasis, Friston's active inference
-- [Researching Mind](https://researchingmind.com) · psychology notebook, in Spanish
+- [Researching Mind](https://researchingmind.com) · bilingual psychology notebook
 
 ---
 
